@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.0.9](https://github.com/RockefellerArchiveCenter/digital_ingest_assembly/compare/v1.0.8...v1.0.9) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([e73338a](https://github.com/RockefellerArchiveCenter/digital_ingest_assembly/commit/e73338a54007119e50d4f1fcb6995eada6b706f8))
+* **deps:** Scheduled dependency updates ([e73338a](https://github.com/RockefellerArchiveCenter/digital_ingest_assembly/commit/e73338a54007119e50d4f1fcb6995eada6b706f8))
+* **deps:** Scheduled dependency updates ([4a0f112](https://github.com/RockefellerArchiveCenter/digital_ingest_assembly/commit/4a0f112b84b77cc40f432615a6f79d966f8cd29a))
+* **deps:** Scheduled dependency updates ([4a0f112](https://github.com/RockefellerArchiveCenter/digital_ingest_assembly/commit/4a0f112b84b77cc40f432615a6f79d966f8cd29a))
+* **deps:** Scheduled dependency updates ([8f54546](https://github.com/RockefellerArchiveCenter/digital_ingest_assembly/commit/8f5454654b741ab00114eda10d4919aa273fc47c))
+
 ## [1.0.8](https://github.com/RockefellerArchiveCenter/digital_ingest_assembly/compare/v1.0.7...v1.0.8) (2026-11-19)
 
 
